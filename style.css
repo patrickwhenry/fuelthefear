@@ -1,0 +1,63 @@
+/* --- Global Styles --- */
+body {
+    background-color: #0d0d0d;
+    color: #e0e0e0;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    text-align: center;
+}
+
+/* --- Header Section --- */
+header {
+    padding: 50px 20px;
+    border-bottom: 2px solid #880000;
+}
+
+h1 {
+    color: #ff0000;
+    font-size: 3rem;
+    letter-spacing: 5px;
+    text-shadow: 2px 2px #440000;
+    margin-bottom: 10px; /* Added a little space above the tagline */
+}
+
+/* ADD THE UPDATED TAGLINE CODE HERE */
+.tagline {
+    font-style: italic;
+    color: #aaaaaa;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    transition: color 0.5s ease, text-shadow 0.5s ease;
+}
+
+.tagline:hover {
+    color: #ff0000;
+    text-shadow: 0 0 8px #880000;
+    cursor: default;
+}
+
+/* --- News Feed Section --- */
+#feed-container {
+    max-width: 800px;
+    margin: 20px auto;
+    text-align: left;
+    padding: 0 20px;
+}
+
+.news-item {
+    background: #1a1a1a;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid #880000;
+    transition: 0.3s;
+}
+
+.news-item:hover {
+    background: #252525;
+}
+
+.news-item a {
+    color: #ff4444;
+    text-decoration: none;
+    font-weight: bold;
+}
