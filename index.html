@@ -3,22 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fuel The Fear | Horror News Hub</title>
+    <title>Fuel The Fear | Horror Hub</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
         <h1>FUEL THE FEAR</h1>
-        <!-- This class matches the .tagline in your CSS -->
         <p class="tagline">What Fuels Yours?</p>
     </header>
 
     <main>
-        <section id="news-feed">
-            <h2>Latest Scares</h2>
-            <div id="feed-container">Loading the latest horror...</div>
-        </section>
+        <div class="content-wrapper">
+            <!-- News Column -->
+            <section id="news-feed">
+                <h2>Latest Scares</h2>
+                <div id="feed-container" class="loader">Summoning news...</div>
+            </section>
+
+            <!-- Trailers Column -->
+            <section id="trailer-feed">
+                <h2>New Trailers</h2>
+                <div id="trailer-container" class="loader">Unearthing trailers...</div>
+            </section>
+        </div>
     </main>
 
     <footer>
